@@ -19,6 +19,7 @@
 ```
 
 - initialize
+```
 Reveal.initialize({
     controls: false,                 // 右下のコントロールを非表示
     progress: false,                 // 下部の進捗バーを非表示
@@ -42,5 +43,5 @@ Reveal.initialize({
     parallaxBackgroundSize: '2100px 1024x',
 
 });
-
+```
 [http://qiita.com/tbpgr/items/fe0a1a7ca91cbb59eb99]
