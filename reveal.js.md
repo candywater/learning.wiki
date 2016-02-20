@@ -5,11 +5,16 @@
 - [latex space](http://www.latex-cmd.com/struct/space.html)
 
 ---
-
+```
 <div data-markdown>
-
 </div>
-
+<p style="text-align: left" class="fragment">
+</p>
+<aside class="notes">
+発表者が見るノート
+伝えたいことをメモ
+</aside>
+```
 ---
 
 - math.js
