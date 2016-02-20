@@ -18,6 +18,8 @@
 </script>
 ```
 
+---
+
 - initialize
 ```
 Reveal.initialize({
@@ -43,5 +45,15 @@ Reveal.initialize({
     parallaxBackgroundSize: '2100px 1024x',
 
 });
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {
+      inlineMath: [ ['$','$'], ["\\(","\\)"] ],
+      displayMath: [ ['$$','$$'], ["\\[","\\]"] ]
+    }
+  });
+</script>
 ```
 [http://qiita.com/tbpgr/items/fe0a1a7ca91cbb59eb99]
+
+---
