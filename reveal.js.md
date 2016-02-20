@@ -1,3 +1,7 @@
+- [latex](http://www1.kiy.jp/~yoka/LaTeX/latex.html)
+
+---
+
 - math.js
 ```html5
 <script>
