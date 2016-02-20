@@ -1,5 +1,5 @@
 - html
-<  &lt;
+<  ``` &lt; ```
 
 - [latex](http://www1.kiy.jp/~yoka/LaTeX/latex.html)
 
