@@ -3,6 +3,7 @@
 
 - [latex](http://www1.kiy.jp/~yoka/LaTeX/latex.html)
 - [latex space](http://www.latex-cmd.com/struct/space.html)
+- [latex 数式コマンド](http://denko-laboratory.ddo.jp/pc/latex/latex_command_math.htm)
 
 ---
 ```
