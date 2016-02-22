@@ -1,3 +1,5 @@
+[curses ライブラリ関数http://www.kushiro-ct.ac.jp/yanagawa/ex/2-game/doc/curses.html](http://www.kushiro-ct.ac.jp/yanagawa/ex/2-game/doc/curses.html)
+
 
 ###complie
 gcc -Wall example.c -o example -lcurses
