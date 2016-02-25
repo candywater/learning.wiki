@@ -5,6 +5,7 @@
 - [latex space](http://www.latex-cmd.com/struct/space.html)
 
 - [latex 数式コマンド](http://denko-laboratory.ddo.jp/pc/latex/latex_command_math.htm)
+- [latex 記号](http://oku.edu.mie-u.ac.jp/~okumura/texfaq/intro/symbols.pdf)
 
 ---
 ```
