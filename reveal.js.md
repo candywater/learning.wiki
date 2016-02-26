@@ -11,7 +11,7 @@
 
 ---
 
-[markdown](http://qiita.com/higuma/items/3344387e0f2cce7f2cfe)
+- [markdown](http://qiita.com/higuma/items/3344387e0f2cce7f2cfe)
 
 ---
 ```
