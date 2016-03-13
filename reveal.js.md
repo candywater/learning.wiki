@@ -1,5 +1,9 @@
 - html
-<  ``` &lt; ```
+  *  <          ``` &lt; ```
+  *  スペース 	```&nbsp;```　
+  *  >	        ```   &gt;```
+
+- [html特殊文字](http://www.htmq.com/text/index.shtml)
 
 - [latex](http://www1.kiy.jp/~yoka/LaTeX/latex.html)  用例　<-一番使う
 - [latex space](http://www.latex-cmd.com/struct/space.html)
