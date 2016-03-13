@@ -10,3 +10,6 @@
 
 - [java8 oracle japanese](https://docs.oracle.com/javase/jp/8/docs/api/)
 
+- [WEB色見本 原色大辞典 - HTMLカラーコード](http://www.colordic.org/)
+
+  * [HTML,CSS カラーコード一覧表 ｜ 背景色や文字色の設定](http://www.netyasun.com/home/color.html)
