@@ -1,3 +1,7 @@
+##もう使えません。
+##2016-3-12
+
+
 (http://www.dropboxwiki.com/tips-and-tricks/run-multiple-instances-of-dropbox-simultaneously-on-linux-or-mac-os-x)
 
 ```
