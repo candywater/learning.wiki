@@ -2,6 +2,7 @@
   *  <          ``` &lt; ```
   *  スペース 	```&nbsp;```　
   *  >	        ```   &gt;```
+  *  ≠	```&ne;```
 
 - [html特殊文字](http://www.htmq.com/text/index.shtml)
 
