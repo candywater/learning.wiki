@@ -6,6 +6,9 @@
 - [html特殊文字](http://www.htmq.com/text/index.shtml)
 
 - [latex](http://www1.kiy.jp/~yoka/LaTeX/latex.html)  用例　<-一番使う
+
+- [latex symbol reference](http://web.ift.uib.no/Teori/KURS/WRK/TeX/symALL.html)
+
 - [latex space](http://www.latex-cmd.com/struct/space.html)
 
 - [latex 数式コマンド](http://denko-laboratory.ddo.jp/pc/latex/latex_command_math.htm)
