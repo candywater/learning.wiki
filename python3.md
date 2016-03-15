@@ -1,0 +1,1 @@
+[2014-03-28 Python言語について ](http://lo25131.hatenablog.com/entry/2014/03/28/050134)
