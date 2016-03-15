@@ -5,3 +5,7 @@
   * [Pythonで競技プログラミングする時に知っておきたいtips(データ構造編)](qiita.com/lethe2211/items/fe4e7870ef896ad750bba)
   
   * [Pythonで競技プログラミングする時に知っておきたいtips(入出力編)](http://qiita.com/lethe2211/items/6cbade2bc547649bc040)
+
+---
+
+- [Python 3: 第 1 回 何が新しいのか2008年 12月 19日](https://www.ibm.com/developerworks/jp/linux/library/l-python3-1/)
