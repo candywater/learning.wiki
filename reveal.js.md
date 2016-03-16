@@ -19,6 +19,30 @@
 
 ---
 
+ - [How to show same content in every page (same header/footer, by example) when exporting to pdf #806](https://github.com/hakimel/reveal.js/issues/806)
+
+ - [Master slide with headers and footers #174](https://github.com/hakimel/reveal.js/issues/174)
+  ```
+Glad you like it! 
+If you want some persistent elements you can place them directly 
+in the <div class="slides">` container. 
+That's where I keep the controls and progress bar etc.
+  ```
+
+ - [e-gor/Reveal.js-Title-Footer](https://github.com/e-gor/Reveal.js-Title-Footer)
+
+ - [footer-reveal.js](http://iainandrew.github.io/footer-reveal/)(没用过，不知道效果)
+```
+Download and add footer-reveal.js after jQuery, before your closing <body> tag.
+
+<script src="jquery.min.js"></script>
+<script src="footer-reveal.js"></script>
+Then, in your JS file, call the footerReveal() function on your footer element. Like this:
+
+$('footer').footerReveal();
+```
+---
+
 - [markdown](http://qiita.com/higuma/items/3344387e0f2cce7f2cfe)
 
 ---
