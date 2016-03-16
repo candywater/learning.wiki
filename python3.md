@@ -9,3 +9,7 @@
 ---
 
 - [Python 3: 第 1 回 何が新しいのか2008年 12月 19日](https://www.ibm.com/developerworks/jp/linux/library/l-python3-1/)
+
+---
+
+- [Pythonを学ぼう](http://www.isl.ne.jp/pcsp/python/)
