@@ -19,7 +19,6 @@
 
 ---
 
- - [How to show same content in every page (same header/footer, by example) when exporting to pdf #806](https://github.com/hakimel/reveal.js/issues/806)
 
  - [Master slide with headers and footers #174](https://github.com/hakimel/reveal.js/issues/174)
   ```
