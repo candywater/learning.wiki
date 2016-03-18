@@ -13,3 +13,5 @@
 ---
 
 - [Pythonを学ぼう](http://www.isl.ne.jp/pcsp/python/)
+
+- [Python3系 基礎文法](http://qiita.com/rohinomiya/items/aab6b16d1a470871713c)
