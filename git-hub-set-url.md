@@ -7,3 +7,7 @@
 Host github.com
   Compression yes
   Ciphers arcfour256
+
+---
+
+[delete git ssh](http://qiita.com/hnakamur/items/cb04882cc69f2d1a7367)
