@@ -8,6 +8,8 @@
 
 - [latex](http://www1.kiy.jp/~yoka/LaTeX/latex.html)  用例　<-一番使う
 
+- [tex アクセント表記](http://www.biwako.shiga-u.ac.jp/sensei/kumazawa/tex/accent.html)
+
 - [latex symbol reference](http://web.ift.uib.no/Teori/KURS/WRK/TeX/symALL.html)
 
 - [latex space](http://www.latex-cmd.com/struct/space.html)
