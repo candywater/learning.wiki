@@ -17,8 +17,8 @@ stderr
 
 
 参考資料：
-https://qiita.com/richmikan@github/items/a3803d816c196ecebff5
-https://stackoverflow.com/questions/617182/with-bash-scripting-how-can-i-suppress-all-output-from-a-command
-https://qiita.com/r_plus/items/41fb31285fb64fb4be85
-https://qiita.com/laikuaut/items/e1cc312ffc7ec2c872fc
-http://www.shioji.jp/ELUG/Debian/20030109redirect.html
+- https://qiita.com/richmikan@github/items/a3803d816c196ecebff5
+- 重要：https://stackoverflow.com/questions/617182/with-bash-scripting-how-can-i-suppress-all-output-from-a-command
+- https://qiita.com/r_plus/items/41fb31285fb64fb4be85
+- 重要：https://qiita.com/laikuaut/items/e1cc312ffc7ec2c872fc
+- http://www.shioji.jp/ELUG/Debian/20030109redirect.html
