@@ -1,0 +1,24 @@
+ファイル・ディスクリプター番号 	出力先
+0 	標準入力
+1 	標準出力
+2 	標準エラー出力
+n 	任意の入出力先
+
+標準出力⇒ファイル1、標準エラー出力⇒ファイル2
+
+標準出力と標準エラー出力を別ファイルに出力してみよう。
+
+$ bash stdout_and_stderr.sh 1> stdout.log 2> stderr.log
+$ cat stdout.log
+stdout
+$ cat stderr.log
+stderr
+
+
+
+参考資料：
+https://qiita.com/richmikan@github/items/a3803d816c196ecebff5
+https://stackoverflow.com/questions/617182/with-bash-scripting-how-can-i-suppress-all-output-from-a-command
+https://qiita.com/r_plus/items/41fb31285fb64fb4be85
+https://qiita.com/laikuaut/items/e1cc312ffc7ec2c872fc
+http://www.shioji.jp/ELUG/Debian/20030109redirect.html
