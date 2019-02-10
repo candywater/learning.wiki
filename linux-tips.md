@@ -36,3 +36,10 @@ stderr
 - https://qiita.com/r_plus/items/41fb31285fb64fb4be85
 - 重要：https://qiita.com/laikuaut/items/e1cc312ffc7ec2c872fc
 - http://www.shioji.jp/ELUG/Debian/20030109redirect.html
+
+# ubuntu 
+
+```
+sudo tasksel
+ubuntu desktop environment switcher
+```
