@@ -1,16 +1,19 @@
 [curses ライブラリ関数http://www.kushiro-ct.ac.jp/yanagawa/ex/2-game/doc/curses.html](http://www.kushiro-ct.ac.jp/yanagawa/ex/2-game/doc/curses.html)
 
 
-###complie
+### complie
+
 gcc -Wall example.c -o example -lcurses
 
-###way of output
+### way of output
+
 ```
-printf("\e[32m redColor\n");
+printf("\e[32m redColor\n");  
 cout<<"\e[2J\n";  //this is reset of terminal 
 ```
 
-###table of ESC code
+### table of ESC code
+
 文字色の変更||背景色の変更||カーソルの移動||
 ---|---|---|---|---|---|---|---|
 Esc[30m|黒|Esc[40m|黒|Esc[nA|n行上へ
@@ -24,7 +27,7 @@ Esc[37m|白|Esc[47m|白|Esc[2J|画面のクリア
 
 
 
-[2.6 対応している制御コード一覧](http://nanno.dip.jp/softlib/man/rlogin/ctrlcode.html#ESC)
+[2.6 対応している制御コード一覧](http://nanno.dip.jp/softlib/man/rlogin/ctrlcode.html#ESC)  
 
 
 
