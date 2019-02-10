@@ -1,4 +1,4 @@
-[Language](https://github.com/candywater/learning/wiki/Language)  
+[Language](https://github.com/candywater/learning/wiki/Language)
 
-[Linux-Tips](https://github.com/candywater/learning/wiki/linux-tips)  
+[Linux-Tips](https://github.com/candywater/learning/wiki/linux-tips)
 
