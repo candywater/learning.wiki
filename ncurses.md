@@ -1,4 +1,5 @@
-[curses ライブラリ関数http://www.kushiro-ct.ac.jp/yanagawa/ex/2-game/doc/curses.html](http://www.kushiro-ct.ac.jp/yanagawa/ex/2-game/doc/curses.html)
+[curses ライブラリ関数  
+http://www.kushiro-ct.ac.jp/yanagawa/ex/2-game/doc/curses.html](http://www.kushiro-ct.ac.jp/yanagawa/ex/2-game/doc/curses.html)
 
 
 ### complie
@@ -29,9 +30,6 @@ cout<<"\e[2J\n";  //this is reset of terminal
 
 [2.6 対応している制御コード一覧](http://nanno.dip.jp/softlib/man/rlogin/ctrlcode.html#ESC)  
 
-
-
-
-
 ###reference
+
 [curses による端末制御](http://www.kushiro-ct.ac.jp/yanagawa/ex/2-game/01.html)
