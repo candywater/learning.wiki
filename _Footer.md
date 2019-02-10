@@ -1,1 +1,1 @@
-copyleft candywater 2019
+copyleft &copy; candywater 2019
