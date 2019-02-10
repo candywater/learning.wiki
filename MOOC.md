@@ -26,3 +26,6 @@
 ### Advanced 1 - 7 | MIT 16.412J Cognitive Robotics, Spring 2016  
 [https://www.youtube.com/watch?v=_4u9W1xOuts&list=PLUl4u3cNGP62Bkdzwe7caTZC7soj7ZYvk](https://www.youtube.com/watch?v=_4u9W1xOuts&list=PLUl4u3cNGP62Bkdzwe7caTZC7soj7ZYvk)
 
+### MIT 21F.223/21F.224 Listening, Speaking, and Pronunciation  
+[https://www.youtube.com/watch?v=zvu9SoCyDec&list=PL2FF9177E2D53E708](https://www.youtube.com/watch?v=zvu9SoCyDec&list=PL2FF9177E2D53E708)
+
