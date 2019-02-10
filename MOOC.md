@@ -12,7 +12,10 @@
 [https://www.youtube.com/watch?v=HtSuA80QTyo&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb](https://www.youtube.com/watch?v=HtSuA80QTyo&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb)
 
 ### Lec 1 - 39 | MIT 18.01 Single Variable Calculus, Fall 2007  
-[ https://www.youtube.com/watch?v=jbIQW0gkgxo&list=PLE2215608E2574180]( https://www.youtube.com/watch?v=jbIQW0gkgxo&list=PLE2215608E2574180)
+[https://www.youtube.com/watch?v=7K1sB05pE0A&list=PL590CCC2BC5AF3BC1](https://www.youtube.com/watch?v=7K1sB05pE0A&list=PL590CCC2BC5AF3BC1)
+
+### MIT Calculus Revisited: Single Variable Calculus  
+[https://www.youtube.com/watch?v=MFRWDuduuSw&list=PL3B08AE665AB9002A](https://www.youtube.com/watch?v=MFRWDuduuSw&list=PL3B08AE665AB9002A)
 
 ### Lec 1 - 35 | MIT 18.02 Multivariable Calculus, Fall 2007  
 [https://www.youtube.com/watch?v=PxCxlsl_YwY&list=PL4C4C8A7D06566F38](https://www.youtube.com/watch?v=PxCxlsl_YwY&list=PL4C4C8A7D06566F38)
