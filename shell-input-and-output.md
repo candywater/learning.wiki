@@ -1,18 +1,18 @@
-ファイル・ディスクリプター番号 	出力先
-0 	標準入力
-1 	標準出力
-2 	標準エラー出力
-n 	任意の入出力先
+ファイル・ディスクリプター番号 |	出力先  
+0 	| 標準入力  
+1 	| 標準出力  
+2 	| 標準エラー出力  
+n 	| 任意の入出力先  
 
-標準出力⇒ファイル1、標準エラー出力⇒ファイル2
+標準出力⇒ファイル1、標準エラー出力⇒ファイル2  
 
-標準出力と標準エラー出力を別ファイルに出力してみよう。
+標準出力と標準エラー出力を別ファイルに出力してみよう。  
 
-$ bash stdout_and_stderr.sh 1> stdout.log 2> stderr.log
-$ cat stdout.log
-stdout
-$ cat stderr.log
-stderr
+$ bash stdout_and_stderr.sh 1> stdout.log 2> stderr.log  
+$ cat stdout.log  
+stdout  
+$ cat stderr.log  
+stderr  
 
 
 
