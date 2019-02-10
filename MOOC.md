@@ -3,13 +3,16 @@
 
 [https://www.youtube.com/watch?v=ZK3O402wf1c&list=PLE7DDD91010BC51F8](https://www.youtube.com/watch?v=ZK3O402wf1c&list=PLE7DDD91010BC51F8)
 
+<!--### Lec 1 - 25 | MIT 6.046J / 18.410J Introduction to Algorithms (SMA 5503), Fall 2005
+[https://www.youtube.com/watch?v=JPyuH4qXLZ0&list=PL8B24C31197EC371C](https://www.youtube.com/watch?v=JPyuH4qXLZ0&list=PL8B24C31197EC371C)-->
+
+### Lec 1 - 24 / R1 - R24 | MIT 6.006 Introduction to Algorithms, Fall 2011
+
+[https://www.youtube.com/watch?v=HtSuA80QTyo&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb](https://www.youtube.com/watch?v=HtSuA80QTyo&list=PLUl4u3cNGP61Oq3tWYp6V_F-5jb5L2iHb)
+
 ### Lec 1 - 39 | MIT 18.01 Single Variable Calculus, Fall 2007
 
 [ https://www.youtube.com/watch?v=jbIQW0gkgxo&list=PLE2215608E2574180]( https://www.youtube.com/watch?v=jbIQW0gkgxo&list=PLE2215608E2574180)
-
-### Lec 1 - 25 | MIT 6.046J / 18.410J Introduction to Algorithms (SMA 5503), Fall 2005
-
-[https://www.youtube.com/watch?v=JPyuH4qXLZ0&list=PL8B24C31197EC371C](https://www.youtube.com/watch?v=JPyuH4qXLZ0&list=PL8B24C31197EC371C)
 
 ### Lec 1 - 35 | MIT 18.02 Multivariable Calculus, Fall 2007
 
