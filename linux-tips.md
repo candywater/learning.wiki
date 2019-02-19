@@ -47,7 +47,7 @@ ubuntu desktop environment switcher
 # debian 初期設定  
 
 - https://debgen.simplylinux.ch/  
-- https://debgen.xyz/  
+<!-- - https://debgen.xyz/  -->  
 ```apt install curl wget apt-transport-https dirmngr```
 
 
