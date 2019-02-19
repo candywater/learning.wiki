@@ -48,6 +48,6 @@ ubuntu desktop environment switcher
 
 - https://debgen.simplylinux.ch/  
 <!-- - https://debgen.xyz/  -->  
-```apt install curl wget apt-transport-https dirmngr```
-
+```apt install curl wget apt-transport-https dirmngr```  
+```/etc/apt/sources.list```
 
