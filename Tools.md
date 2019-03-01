@@ -1,0 +1,41 @@
+### DB
+
+pgAdmin4  
+postgresql  
+indexedDB  
+sqllite  
+mongodb  
+nosql  
+
+### package 
+
+choco(win)  
+brew(mac)  
+pacman
+
+
+### virtual machine
+
+vagrant  
+virtual box
+
+
+### debug
+
+valgrind
+
+### win
+
+wsl-terminal  
+
+
+### h/w infomation
+
+hwinfo  
+cpu-z  
+open hardware monitor  
+
+### interesting
+
+jsfuck  
+go-ipfs
