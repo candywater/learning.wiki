@@ -17,6 +17,9 @@ choco(win)
 brew(mac)  
 pacman
 
+### net tools
+
+iproute2 
 
 ### virtual machine
 
