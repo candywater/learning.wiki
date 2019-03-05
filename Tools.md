@@ -7,6 +7,12 @@ sqllite
 mongodb  
 nosql  
 
+### front-end
+
+slim  
+sass  
+liquid
+
 ### ssh
 
 winscp
