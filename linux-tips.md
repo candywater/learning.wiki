@@ -73,6 +73,6 @@ deb-src http://ftp.debian.org/debian stretch-backports main
 # centos 
 
 ```
-yum install -y vim git zsh tree
+yum install -y vim git zsh tree epel-release
 ```
 
