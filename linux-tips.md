@@ -69,6 +69,10 @@ deb http://ftp.debian.org/debian stretch-backports main
 deb-src http://ftp.debian.org/debian stretch-backports main
 ```  
 
+```
+apt install vim git zsh tree 
+```
+
 
 # centos 
 
