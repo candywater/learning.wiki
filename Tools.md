@@ -3,7 +3,7 @@
 pgAdmin4  
 postgresql  
 indexedDB  
-sqllite  
+sqlite  
 mongodb  
 nosql  
 
