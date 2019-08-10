@@ -52,3 +52,7 @@ open hardware monitor
 
 jsfuck  
 go-ipfs
+
+### remote
+
+xrdp
