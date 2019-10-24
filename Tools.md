@@ -9,8 +9,8 @@ nosql
 
 ### front-end
 
-slim  
-sass  
+slim  (or Haml)
+sass  (or Less)
 liquid
 
 ### ssh
