@@ -56,3 +56,7 @@ go-ipfs
 ### remote
 
 xrdp
+
+### win service
+
+nssm
