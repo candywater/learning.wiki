@@ -60,3 +60,8 @@ xrdp
 ### win service
 
 nssm
+
+### package manager
+
+choco  
+Scoop
