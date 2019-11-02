@@ -55,7 +55,8 @@ go-ipfs
 
 ### remote
 
-xrdp
+xrdp (linux -> win)
+vnc viewer (mac -> win)
 
 ### win service
 
