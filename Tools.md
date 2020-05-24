@@ -22,6 +22,8 @@ winscp
 choco(win)  
 brew(mac)  
 pacman
+zypper
+apt
 
 ### net tools
 
