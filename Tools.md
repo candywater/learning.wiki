@@ -67,3 +67,9 @@ nssm
 
 choco  
 Scoop
+
+### paint
+
+krita
+inkscape
+gimp
