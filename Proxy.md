@@ -1,0 +1,23 @@
+# git
+
+~/.gitconfig 
+```
+[http]
+  proxy = socks5://localhost:8080
+```
+```git config --global http.proxy socks5://localhost:1080```
+
+[https://cms-sw.github.io/tutorial-proxy.html](https://cms-sw.github.io/tutorial-proxy.html)
+
+
+# pip / rubygem
+
+set environment variables
+
+```
+set http_proxy=http://[username:password@]proxyserver:port
+set https_proxy=https://[username:password@]proxyserver:port
+```
+
+[https://stackoverflow.com/questions/4418/how-do-i-update-ruby-gems-from-behind-a-proxy-isa-ntlm](https://stackoverflow.com/questions/4418/how-do-i-update-ruby-gems-from-behind-a-proxy-isa-ntlm)
+[https://leifengblog.net/blog/how-to-use-pip-behind-a-proxy/](https://leifengblog.net/blog/how-to-use-pip-behind-a-proxy/)
