@@ -13,3 +13,5 @@
 [Lib](https://github.com/candywater/learning/wiki/Lib)
 
 [Links](https://github.com/candywater/learning/wiki/Links)
+
+[Cli Tips](https://github.com/candywater/learning/wiki/cli-tips)
