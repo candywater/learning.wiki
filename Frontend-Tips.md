@@ -10,13 +10,11 @@
 
 [https://github.com/mpneuried/markdown-benchmark](https://github.com/mpneuried/markdown-benchmark)
 
-[https://github.com/showdownjs/showdown](https://github.com/showdownjs/showdown)
++ [Marked](https://github.com/markedjs/marked)
++ [Markdown-it](https://github.com/markdown-it/markdown-it)
++ [Markdown-js (Archived)](https://github.com/evilstreak/markdown-js)
++ [Showdown](https://github.com/showdownjs/showdown)
 
-[https://github.com/evilstreak/markdown-js](https://github.com/evilstreak/markdown-js)
-
-[https://github.com/markdown-it/markdown-it](https://github.com/markdown-it/markdown-it)
-
-[https://marked.js.org/](https://marked.js.org/)
 
 ### high light
 
