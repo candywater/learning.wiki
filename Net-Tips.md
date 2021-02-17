@@ -1,19 +1,20 @@
 [https://docs.github.com/ja/github/using-git/adding-a-remote](https://docs.github.com/ja/github/using-git/adding-a-remote)
 
 #### git add remote
-
+```
 $ git remote add origin https://github.com/user/repo.g
-
+```
 
 #### git change remote url
-
+```
 $ git remote set-url origin https://github.com/USERNAME/REPOSITORY.git
-
+```
 #### git remove remote
-
+```
 $ git remote rm destination
-
+```
 #### git check remote
-
+```
 $ git remote -v
 > destination https://github.com/オーナー/リポジトリ.git (push)
+```
