@@ -35,9 +35,9 @@ Host github.com
 
 ```
 $ gpg --full-generate-key
-$ gpg --full-generate-key
+$ gpg --default-new-key-algo rsa4096 --gen-key
 $ gpg --list-secret-keys --keyid-format LONG
-$ gpg --full-generate-key
+$ gpg --armor --export 3AA5C34371567BD2
 ```
 
 ### generate SSH keys
