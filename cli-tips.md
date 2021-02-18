@@ -25,8 +25,8 @@ $ npm config list
 
 ```
 Host github.com
-	HostName github.com
-	ProxyCommand /opt/homebrew/bin/corkscrew 127.0.0.1 1087 %h %p
-	IdentityFile ~/.ssh/<your_private_key>
-	User git
+    HostName github.com
+    ProxyCommand /opt/homebrew/bin/corkscrew 127.0.0.1 1087 %h %p
+    IdentityFile ~/.ssh/<your_private_key>
+    User git
 ```
