@@ -20,3 +20,13 @@ $ npm -g config set https-proxy http://proxyserver:8080
 $ npm -g config set registry http://registry.npmjs.org/
 $ npm config list
 ```
+
+### ssh proxy
+
+```
+Host github.com
+	HostName github.com
+	ProxyCommand /opt/homebrew/bin/corkscrew 127.0.0.1 1087 %h %p
+	IdentityFile ~/.ssh/<your_private_key>
+	User git
+```
