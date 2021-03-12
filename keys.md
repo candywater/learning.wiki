@@ -39,3 +39,42 @@ gpg --export-secret-keys YOUR_ID_HERE > private.key
 ```
 gpg --import private.key
 ```
+
+
+### delete gpg
+
+```
+gpg --delete-key key-ID
+```
+
+### kali gpg keys
+
+[https://unix.stackexchange.com/questions/421821/invalid-signature-for-kali-linux-repositories-the-following-signatures-were-i](https://unix.stackexchange.com/questions/421821/invalid-signature-for-kali-linux-repositories-the-following-signatures-were-i)
+
+
+```
+wget -q -O - https://archive.kali.org/archive-key.asc | apt-key add
+```
+
+```
+Add the gpg key:
+
+gpg --keyserver hkp://keys.gnupg.net --recv-key 7D8D0BF6
+
+Check the fingerprint:
+
+gpg --fingerprint 7D8D0BF6
+
+Sample output:
+
+pub   rsa4096 2012-03-05 [SC] [expires: 2021-02-03]
+      44C6 513A 8E4F B3D3 0875  F758 ED44 4FF0 7D8D 0BF6
+uid           [ unknown] Kali Linux Repository <devel@kali.org>
+sub   rsa4096 2012-03-05 [E] [expires: 2021-02-03]
+
+then :
+
+gpg -a --export 7D8D0BF6 | apt-key add -
+apt update
+
+```
