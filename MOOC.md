@@ -33,4 +33,8 @@
 
 ### Operating System
 
-https://pages.cs.wisc.edu/~remzi/OSTEP/
+[https://pages.cs.wisc.edu/~remzi/OSTEP/](https://pages.cs.wisc.edu/~remzi/OSTEP/)
+
+### Beej's Guides
+
+[https://beej.us/guide/](https://beej.us/guide/)
