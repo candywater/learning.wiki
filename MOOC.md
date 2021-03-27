@@ -29,3 +29,6 @@
 ### MIT 21F.223/21F.224 Listening, Speaking, and Pronunciation  
 [https://www.youtube.com/watch?v=zvu9SoCyDec&list=PL2FF9177E2D53E708](https://www.youtube.com/watch?v=zvu9SoCyDec&list=PL2FF9177E2D53E708)
 
+### Operating System
+
+https://pages.cs.wisc.edu/~remzi/OSTEP/
