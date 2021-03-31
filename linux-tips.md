@@ -98,3 +98,21 @@ deb https://mirrors.tuna.tsinghua.edu.cn/debian-security bullseye-security main 
 # deb-src https://mirrors.tuna.tsinghua.edu.cn/debian-security bullseye-security main contrib non-free
 ```
 
+### add user/delete user
+
+>useradd is a low-level utility, Debian and Ubuntu users can use the friendlier adduser command instead.  
+
+(https://www.makeuseof.com/linux-add-user/)[https://www.makeuseof.com/linux-add-user/]  
+(https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command/)[https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command/]  
+
+```
+useradd xxx
+passwd xxx
+userdel xxx
+```
+
+(https://www.makeuseof.com/add-user-to-sudoers/)[https://www.makeuseof.com/add-user-to-sudoers/]
+```
+adduser xxx
+adduser xxx sudo
+```
