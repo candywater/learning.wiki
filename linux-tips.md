@@ -116,3 +116,12 @@ userdel xxx
 adduser xxx
 adduser xxx sudo
 ```
+
+### hwinfo
+
+(https://opensource.com/article/19/9/linux-commands-hardware-information)[https://opensource.com/article/19/9/linux-commands-hardware-information]
+```
+lscpu
+lsb_release -a
+cat /etc/*release
+```
