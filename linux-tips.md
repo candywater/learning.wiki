@@ -117,6 +117,19 @@ adduser xxx
 adduser xxx sudo
 ```
 
+### install
+
+```
+sudo apt update
+sudo apt install vim neovim git zsh emacs nginx apt-transport-https \
+    ca-certificates \
+    curl \
+    gnupg \
+    lsb-release -y 
+sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+curl -fsSL https://download.docker.com/linux/debian/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+```
+
 ### hwinfo
 
 (https://opensource.com/article/19/9/linux-commands-hardware-information)[https://opensource.com/article/19/9/linux-commands-hardware-information]
