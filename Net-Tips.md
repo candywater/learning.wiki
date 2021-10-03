@@ -18,3 +18,13 @@ $ git remote rm destination
 $ git remote -v
 > destination https://github.com/オーナー/リポジトリ.git (push)
 ```
+#### ssh via proxy
+
+```
+Host 192.168.0.1
+	HostName 192.168.0.1
+  ProxyCommand /opt/homebrew/bin/corkscrew 127.0.0.1 7890 %h %p
+	IdentityFile ~/.ssh/private.pem
+	User candywater
+```
+
