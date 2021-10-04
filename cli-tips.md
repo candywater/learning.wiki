@@ -46,3 +46,18 @@ Host github.com
     User git
 ```
 
+### tar
+
+https://xtech.nikkei.com/it/article/COLUMN/20060227/230896/
+```
+書庫ファイルを展開する
+$ tar xvf arch.tar
+
+gzip方式で圧縮した書庫ファイルを作成する
+$ tar zcvf arch.tar.gz arc_dir
+
+bzip2方式で圧縮された書庫ファイルを展開する
+$ tar jxvf arch.tar.bz2
+
+```
+
