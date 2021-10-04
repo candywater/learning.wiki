@@ -145,4 +145,5 @@ https://opensource.com/article/19/9/linux-commands-hardware-information
 lscpu
 lsb_release -a
 cat /etc/*release
+neofetch
 ```
