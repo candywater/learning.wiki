@@ -120,6 +120,10 @@ https://askubuntu.com/questions/335987/remove-sudo-privileges-from-a-user-withou
 ```
 sudo deluser xxx sudo
 ```
+passwd --delete username
+```
+passwd -d username
+```
 
 ### install
 
