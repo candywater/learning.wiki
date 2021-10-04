@@ -116,6 +116,10 @@ https://www.makeuseof.com/add-user-to-sudoers/
 adduser xxx
 adduser xxx sudo
 ```
+https://askubuntu.com/questions/335987/remove-sudo-privileges-from-a-user-without-deleting-the-user
+```
+sudo deluser xxx sudo
+```
 
 ### install
 
