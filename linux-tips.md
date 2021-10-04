@@ -120,7 +120,7 @@ https://askubuntu.com/questions/335987/remove-sudo-privileges-from-a-user-withou
 ```
 sudo deluser xxx sudo
 ```
-passwd --delete username
+https://www.cyberciti.biz/faq/linux-delete-user-password/
 ```
 passwd -d username
 ```
