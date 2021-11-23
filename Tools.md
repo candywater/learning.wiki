@@ -43,6 +43,7 @@ valgrind
 
 wsl-terminal  
 cmder
+Easy Context Menu
 
 
 ### h/w infomation
