@@ -21,3 +21,12 @@ set https_proxy=https://[username:password@]proxyserver:port
 
 [https://stackoverflow.com/questions/4418/how-do-i-update-ruby-gems-from-behind-a-proxy-isa-ntlm](https://stackoverflow.com/questions/4418/how-do-i-update-ruby-gems-from-behind-a-proxy-isa-ntlm)
 [https://leifengblog.net/blog/how-to-use-pip-behind-a-proxy/](https://leifengblog.net/blog/how-to-use-pip-behind-a-proxy/)
+
+# ssh config
+```
+Host xxx.com
+  HostName xxx.com
+  ProxyCommand corkscrew xx.xx.xx.xx:1234 %h %p
+  IdentityFile ~/.xx.privatekey
+  User xxx
+```
