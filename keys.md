@@ -1,10 +1,22 @@
 ### generate GPG keys
 
 ```
-$ gpg --full-generate-key
 $ gpg --default-new-key-algo rsa4096 --gen-key
 $ gpg --list-secret-keys --keyid-format LONG
 $ gpg --armor --export 3AA5C34371567BD2
+
+$ gpg --full-generate-key
+$ gpg -k --keyid-format LONG
+$ gpg -K --keyid-format LONG
+$ gpg --edit-key 3AA5C34371567BD2
+$ gpg -a --export 3AA5C34371567BD2
+$ gpg -a --export-secret-keys 3AA5C34371567BD2
+```
+
+### sign in git
+```
+$ git config user.signingkey 3AA5C34371567BD2
+$ git config --global user.signingkey 3AA5C34371567BD2
 ```
 
 ### generate SSH keys
