@@ -90,3 +90,12 @@ gpg -a --export 7D8D0BF6 | apt-key add -
 apt update
 
 ```
+
+## different git account
+```
+Host github.com-<account_one>
+blabla
+
+Host github.com-<account_two>
+blabla
+```
