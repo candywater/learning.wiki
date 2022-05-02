@@ -15,7 +15,7 @@ $ gpg -a --export-secret-keys 3AA5C34371567BD2
 
 ### sign in git
 ```
-$ git config user.signingkey 3AA5C34371567BD2
+$ git config user.signingkey <secret_long_keyid>
 $ git config --global user.signingkey 3AA5C34371567BD2
 ```
 
