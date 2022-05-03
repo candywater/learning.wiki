@@ -18,6 +18,7 @@ $ gpg -a --export-secret-keys 3AA5C34371567BD2
 $ git config user.signingkey <secret_long_keyid>
 $ git config --global user.signingkey 3AA5C34371567BD2
 $ git config --global --add commit.gpgsign true
+$ git config --global gpg.program "c:/Program Files (x86)/GnuPG/bin/gpg.exe"
 ```
 
 ### generate SSH keys
