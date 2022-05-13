@@ -28,6 +28,15 @@ Host 192.168.0.1
 	User candywater
 ```
 
+#### ssh config
+```
+Host [エイリアス１]
+  HostName リモートのホスト名
+  User リモートユーザー
+  IdentityFile /home/[user名]/.ssh/[秘密鍵]
+```
+https://qiita.com/kazokmr/items/754169cfa996b24fcbf5
+
 #### ruby ssl vert
 https://stackoverflow.com/questions/64038618/ssl-verification-error-when-installing-cocoapods
 
