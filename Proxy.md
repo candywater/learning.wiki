@@ -30,3 +30,10 @@ Host xxx.com
   IdentityFile ~/.xx.privatekey
   User xxx
 ```
+
+# proxy terminal 
+```
+$ export http_proxy="http://PROXY_HOST:PROXY_PORT"
+$ export https_proxy="http://PROXY_HOST:PROXY_PORT" 
+$ export all_proxy="http://PROXY_HOST:PROXY_PORT" 
+```
