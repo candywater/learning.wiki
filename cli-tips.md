@@ -61,3 +61,8 @@ $ tar jxvf arch.tar.bz2
 
 ```
 
+### oh my zsh themes
+
+```
+ZSH_THEME_RANDOM_CANDIDATES=( "amuse" "candy" "ys" "dst" "fino-time" "pmcgee" "re5et" "tjkirch")
+```
