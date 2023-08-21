@@ -41,6 +41,11 @@ $ export all_proxy="http://PROXY_HOST:PROXY_PORT"
 # scoop
 https://github.com/ScoopInstaller/Scoop/wiki/Using-Scoop-behind-a-proxy
 ```
+irm get.scoop.sh | iex
+# You can use proxies if you have network trouble in accessing GitHub, e.g.
+irm get.scoop.sh -Proxy 'http://<ip:port>' | iex
+```
+```
 # If you want to use a proxy that isn't already configured in Internet Options
 [net.webrequest]::defaultwebproxy = new-object net.webproxy "http://proxy.example.org:8080"
 
