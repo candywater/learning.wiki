@@ -37,3 +37,24 @@ $ export http_proxy="http://PROXY_HOST:PROXY_PORT"
 $ export https_proxy="http://PROXY_HOST:PROXY_PORT" 
 $ export all_proxy="http://PROXY_HOST:PROXY_PORT" 
 ```
+
+# scoop
+https://github.com/ScoopInstaller/Scoop/wiki/Using-Scoop-behind-a-proxy
+```
+# If you want to use a proxy that isn't already configured in Internet Options
+[net.webrequest]::defaultwebproxy = new-object net.webproxy "http://proxy.example.org:8080"
+
+# If you want to use the Windows credentials of the logged-in user to authenticate with your proxy
+[net.webrequest]::defaultwebproxy.credentials = [net.credentialcache]::defaultcredentials
+
+# If you want to use other credentials (replace 'username' and 'password')
+[net.webrequest]::defaultwebproxy.credentials = new-object net.networkcredential 'username', 'password'
+```
+
+```
+# anonymous authentication to proxy.example.org on port 8080:
+scoop config proxy proxy.example.org:8080
+
+# or, with authentication:
+scoop config proxy username:password@proxy.example.org:8080
+```
