@@ -40,3 +40,14 @@ https://qiita.com/kazokmr/items/754169cfa996b24fcbf5
 #### ruby ssl vert
 https://stackoverflow.com/questions/64038618/ssl-verification-error-when-installing-cocoapods
 
+#### disable password on ssh server
+https://www.cyberciti.biz/faq/how-to-disable-ssh-password-login-on-linux/
+```
+#/etc/ssh/sshd_config
+ChallengeResponseAuthentication no
+PasswordAuthentication no
+UsePAM no
+PermitRootLogin no
+#PermitRootLogin prohibit-password
+#sudo systemctl reload sshd
+```
