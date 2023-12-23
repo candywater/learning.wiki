@@ -28,6 +28,8 @@ $ ssh-keygen -t ed25519 -C "your_email@example.com"
 $ ssh-keygen -y -f <your_private_key> > <your_public_key>
 $ # pem format public
 $ ssh-keygen -e -m PEM -f <your_private_key>
+$ # pem format private
+$ ssh-keygen -i -m PEM -f <your_private_key>
 ```
 
 ```
