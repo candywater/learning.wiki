@@ -33,6 +33,8 @@ $ # pem format private
 $ ssh-keygen -i -m PEM -f <your_private_key>
 $ # get public key fingerprint 
 $ ssh-keygen -lf <your_private/public_key>
+$ # get private key finger print https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/managing-private-keys-for-github-apps#verifying-private-keys
+$ openssl rsa -in PATH_TO_PEM_FILE -pubout -outform DER | openssl sha256 -binary | openssl base64
 ```
 
 ```
