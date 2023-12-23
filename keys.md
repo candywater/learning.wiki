@@ -25,11 +25,14 @@ $ git config --global gpg.program "c:/Program Files (x86)/GnuPG/bin/gpg.exe"
 
 ```
 $ ssh-keygen -t ed25519 -C "your_email@example.com"
+$ # generate public key
 $ ssh-keygen -y -f <your_private_key> > <your_public_key>
 $ # pem format public
 $ ssh-keygen -e -m PEM -f <your_private_key>
 $ # pem format private
 $ ssh-keygen -i -m PEM -f <your_private_key>
+$ # get public key fingerprint 
+$ ssh-keygen -lf <your_private/public_key>
 ```
 
 ```
