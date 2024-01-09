@@ -63,3 +63,9 @@ scoop config proxy proxy.example.org:8080
 # or, with authentication:
 scoop config proxy username:password@proxy.example.org:8080
 ```
+
+## package manager
+
+```
+$ pnpm update --config.https-proxy=http://127.0.0.1:7890 --config.proxy=http://127.0.0.1:7890
+```
