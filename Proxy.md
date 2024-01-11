@@ -67,5 +67,26 @@ scoop config proxy username:password@proxy.example.org:8080
 ## package manager
 
 ```
+$ # https://github.com/pnpm/pnpm/issues/3274
 $ pnpm update --config.https-proxy=http://127.0.0.1:7890 --config.proxy=http://127.0.0.1:7890
+```
+npm
+```
+npm config set registry https://registry.npmjs.org/
+
+npm config set proxy="<http_proxy>"
+npm config set https-proxy="<https_proxy>"
+
+npm config delete proxy 
+npm config delete https-proxy
+```
+yarn 
+```
+yarn config set registry https://registry.npmjs.org/
+
+yarn config set proxy <http_proxy>
+yarn config set https-proxy <https_proxy>
+
+yarn config delete proxy  
+yarn config delete https-proxy
 ```
