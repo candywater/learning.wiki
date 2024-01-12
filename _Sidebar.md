@@ -20,4 +20,4 @@
 
 [Keys](https://github.com/candywater/learning/wiki/keys)
 
-[Windows Tips]()
+[Windows Tips](https://github.com/candywater/learning/wiki/Windows-Tips)
