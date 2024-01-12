@@ -90,3 +90,9 @@ yarn config set https-proxy <https_proxy>
 yarn config delete proxy  
 yarn config delete https-proxy
 ```
+
+## electron js
+```
+# https://github.com/electron/electron/issues/20739#issuecomment-577981558
+npx cross-env ELECTRON_GET_USE_PROXY=true GLOBAL_AGENT_HTTPS_PROXY=http://localhost:3128 npm install electron
+```
