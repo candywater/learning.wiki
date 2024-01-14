@@ -66,3 +66,12 @@ $ tar jxvf arch.tar.bz2
 ```
 ZSH_THEME_RANDOM_CANDIDATES=( "candy" "ys" "dst" "fino-time" "pmcgee" "re5et" "tjkirch")
 ```
+
+### create boot usb driver
+```
+Linux 上でイメージを USB flash ドライブにコピーするには単に "cp" コマンドを使ってください:
+cp <ファイル> <デバイス>
+
+代わりに "dd" を使うこともできます:
+dd if=<ファイル> of=<デバイス> bs=4M; sync
+```
