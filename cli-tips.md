@@ -75,3 +75,15 @@ cp <ファイル> <デバイス>
 代わりに "dd" を使うこともできます:
 dd if=<ファイル> of=<デバイス> bs=4M; sync
 ```
+
+## dd format
+https://how-to.fandom.com/wiki/How_to_wipe_a_hard_drive_clean_in_Linux
+https://askubuntu.com/questions/215505/how-do-you-monitor-the-progress-of-dd
+```
+#mac diskutil list
+#linux lsblk or blkid
+
+dd if=/dev/zero of=/dev/sdX bs=1M #replace X with the target drive letter.
+dd if=/dev/urandom of=/dev/sdX bs=1M #replace X with the target drive letter.
+dd if=/dev/urandom of=/dev/null status=progress
+```
