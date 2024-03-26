@@ -69,6 +69,7 @@ scoop config proxy username:password@proxy.example.org:8080
 ```
 $ # https://github.com/pnpm/pnpm/issues/3274
 $ pnpm update --config.https-proxy=http://127.0.0.1:7890 --config.proxy=http://127.0.0.1:7890
+$ pnpm -C /folder/path
 ```
 npm
 ```
