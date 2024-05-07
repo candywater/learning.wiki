@@ -87,3 +87,12 @@ dd if=/dev/zero of=/dev/sdX bs=1M #replace X with the target drive letter.
 dd if=/dev/urandom of=/dev/sdX bs=1M #replace X with the target drive letter.
 dd if=/dev/urandom of=/dev/null status=progress
 ```
+
+## git 
+https://stackoverflow.com/questions/65705294/git-rebase-while-maintaining-the-latest-version-of-a-file-in-one-branch
+
+```
+#! /bin/sh
+git checkout <temp-tag> -- <path>
+git diff-index --quiet HEAD || git commit
+```
