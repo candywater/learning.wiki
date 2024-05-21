@@ -117,3 +117,12 @@ https://docs.docker.com/network/proxy/
  }
 }
 ```
+
+## debian 
+https://www.linuxbuzz.com/how-to-configure-proxy-for-apt-command/
+```
+$ sudo vi /etc/apt/apt.conf.d/proxy.conf
+
+Acquire::http::Proxy "http://10.217.32.229:8181/";
+Acquire::https::Proxy "http://10.217.32.229:8181/";
+```
