@@ -126,3 +126,26 @@ $ sudo vi /etc/apt/apt.conf.d/proxy.conf
 Acquire::http::Proxy "http://10.217.32.229:8181/";
 Acquire::https::Proxy "http://10.217.32.229:8181/";
 ```
+
+## wsl
+https://isshiki.medium.com/wsl2-proxy-setting-2647a556c5ec
+
+```
+# WSL1
+alias www='https_proxy="http://127.0.0.1:8080" http_proxy="http://127.0.0.1:8080"'
+
+# or simply
+export https_proxy="http://127.0.0.1:8080"
+export http_proxy="http://127.0.0.1:8080"
+```
+
+```
+# WSL2
+export hostip=$(cat /etc/resolv.conf | grep nameserver | awk '{ print $2 }')
+alias www="https_proxy=\"http://${hostip}:8080\" http_proxy=\"http://${hostip}:8080\""
+
+# or set it global
+export hostip=$(cat /etc/resolv.conf | grep nameserver | awk '{ print $2 }')
+export https_proxy="http://${hostip}:8080" 
+export http_proxy="http://${hostip}:8080"
+```
