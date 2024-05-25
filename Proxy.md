@@ -110,7 +110,7 @@ https://docs.docker.com/network/proxy/
 {
  "proxies": {
    "default": {
-     "httpProxy": "http://proxy.example.com:3128",
+     "httpProxy": "http://host.docker.internal:3128",
      "httpsProxy": "https://proxy.example.com:3129",
      "noProxy": "*.test.example.com,.example.org,127.0.0.0/8"
    }
