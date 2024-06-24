@@ -109,6 +109,9 @@ https://linuxize.com/post/how-to-create-users-in-linux-using-the-useradd-command
 useradd xxx
 passwd xxx
 userdel xxx
+
+sudo usermod -aG sudo bob
+sudo usermod -aG wheel bob
 ```
 
 https://www.makeuseof.com/add-user-to-sudoers/
