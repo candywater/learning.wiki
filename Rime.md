@@ -1,0 +1,1 @@
+dict: https://github.com/iDvel/rime-ice
